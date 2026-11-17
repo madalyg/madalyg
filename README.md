@@ -41,11 +41,6 @@ Microcontrollers · Arduino prototyping · optical sensors · laser optics · DC
 Performance-oriented c++ simulations · MATLAB/Simulink · flight dynamics
 
 
-💬 English, French, Italian, Spanish
-
-### Some things I love
-Aviation, language learning, exploring the world, weightlifting, mountain hiking, fashion, and writing
-
 <!--
 **madalyg/madalyg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
