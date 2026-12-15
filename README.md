@@ -31,14 +31,14 @@ Python · C++ · Java · JS/TS
 **Scientific computing & ML**  
 NumPy · SciPy · Pandas · Matplotlib · Monte Carlo simulation · signal processing (FFT, denoising) · PyTorch · scikit-learn · convolutional autoencoders · large-scale scientific data pipelines · RK4
 
-**Software & cloud**  
-Linux · Git · Docker · REST APIs · SQL (PostgreSQL) · AWS · Node.js
+**Systems and Tools**  
+Linux · Git · Docker · Pytest · REST APIs · SQL (PostgreSQL) · AWS · Node.js
 
 **Hardware & embedded**  
 Microcontrollers · Arduino prototyping · optical sensors · laser optics · DC power systems · Fusion 360 · 3D printing · soldering & bench EE
 
 **Currently building toward**  
-Performance-oriented c++ simulations · MATLAB/Simulink · flight dynamics
+Performance-oriented c++ simulations · flight dynamics
 
 
 <!--
