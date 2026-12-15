@@ -35,7 +35,7 @@ NumPy · SciPy · Pandas · Matplotlib · Monte Carlo simulation · signal proce
 Linux · Git · Docker · Pytest · REST APIs · SQL (PostgreSQL) · AWS · Node.js
 
 **Hardware & embedded**  
-Microcontrollers · Arduino prototyping · optical sensors · laser optics · DC power systems · Fusion 360 · 3D printing · soldering & bench EE
+Microcontrollers · optical sensors · laser optics · DC power systems · Fusion 360 · 3D printing · soldering & bench EE
 
 **Currently building toward**  
 Performance-oriented c++ simulations · flight dynamics
