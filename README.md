@@ -1,6 +1,6 @@
 # Madaly G
 
-Software engineer and early career computational physicist combining code, physics, and hardware.
+Software engineer and early career computational physicist combining code, physics, and hardware testing.
 
 **B.S. Physics** · preparing for **M.S. Electrical & Computer Engineering** (with a focus on autonomous spacecraft systems)  
 7+ years programming · 2+ years enterprise software & IOT / embedded systems
