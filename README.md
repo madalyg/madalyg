@@ -5,7 +5,7 @@ Software engineer and early career computational physicist combining code, physi
 **B.S. Physics** · preparing for **M.S. Electrical & Computer Engineering** (with a focus on autonomous spacecraft systems)  
 7+ years programming · 2+ years enterprise software & IOT / embedded systems
 
-Automating computational astrophysics research (large quasar spectra datasets, pipelines with ML integration)
+Automating computational astrophysics research (large quasar spectra datasets, pipelines with machine learning integration)
 
 
 Seattle · first-generation college graduate and WSOS Scholar
@@ -18,7 +18,7 @@ Seattle · first-generation college graduate and WSOS Scholar
 
 ### Selected work
 
-- [SpenderQ-LYA](https://github.com/madalyg/SpenderQ-LYA) — ML pipeline for large quasar spectroscopic catalogs (SpenderQ / convolutional autoencoder)
+- [SpenderQ-LYA](https://github.com/madalyg/SpenderQ-LYA) — ML pipeline for noisy, high volume quasar spectroscopic data (SpenderQ / convolutional autoencoder)
 - [Synapse](https://github.com/madalyg/Synapse) — AI task prioritization with Google Calendar/Tasks
 - [rocket_operation_sim](https://github.com/madalyg/rocket_operation_sim) — rocket flight dynamics / GNC simulation (C++). Implements RK4 integration and automated testing
 
@@ -35,7 +35,7 @@ NumPy · SciPy · Pandas · Matplotlib · Monte Carlo simulation · signal proce
 Linux · Git · Docker · Pytest · REST APIs · SQL (PostgreSQL) · AWS · Node.js
 
 **Hardware & embedded**  
-Microcontrollers · optical sensors · laser optics · DC power systems · Fusion 360 · 3D printing · soldering & bench EE
+Microcontrollers · optical sensors · laser optics · DC power systems · Fusion 360 · 3D printing · soldering & bench EE · KiCad
 
 **Currently building toward**  
 Performance-oriented c++ simulations · flight dynamics
