@@ -18,7 +18,7 @@ Seattle · first-generation college graduate and WSOS Scholar
 
 ### Selected work
 
-- [SpenderQ-LYA](https://github.com/madalyg/SpenderQ-LYA) — ML pipeline for noisy, high volume quasar spectroscopic data (SpenderQ / convolutional autoencoder)
+- [SpenderQ-LYA](https://github.com/madalyg/SpenderQ-LYA) — Automated ML pipeline for noisy, high volume quasar spectroscopic data (SpenderQ / convolutional autoencoder)
 - [Synapse](https://github.com/madalyg/Synapse) — AI task prioritization with Google Calendar/Tasks
 - [rocket_operation_sim](https://github.com/madalyg/rocket_operation_sim) — rocket flight dynamics / GNC simulation (C++). Implements RK4 integration and automated testing
 
