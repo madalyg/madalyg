@@ -2,7 +2,7 @@
 
 Software engineer combining code, physics, and hardware.
 
-**B.S. Physics** · preparing for **M.S. Electrical & Computer Engineering** (with a focus on autonomous spacecraft systems)  
+**B.S. Physics 2026** · preparing for **M.S. Electrical & Computer Engineering** (with a focus on autonomous spacecraft systems)  
 7+ years programming · 2+ years enterprise software & IOT / embedded systems
 
 Automating computational astrophysics research (large quasar spectra datasets, pipelines with machine learning integration)
