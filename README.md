@@ -39,7 +39,7 @@ Linux · Git · Docker · Pytest · REST APIs · SQL (PostgreSQL) · AWS · Node
 Microcontrollers · optical sensors · laser optics · DC power systems · Fusion 360 · 3D printing · soldering & bench EE · KiCad
 
 **Currently building toward**  
-Performance-oriented c++ simulations · flight dynamics
+Performance-oriented c++ physics simulations · flight dynamics
 
 
 <!--
