@@ -19,7 +19,7 @@ Seattle · first-generation college graduate and WSOS Scholar
 ### Selected work
 
 - [SpenderQ-LYA](https://github.com/madalyg/SpenderQ-LYA) — Automated ML pipeline for noisy, high volume quasar spectroscopic data (uses SpenderQ / convolutional autoencoder)
-- [Quasar Research Pipeline](https://github.com/paolaUWB/DR16Q/tree/Maddi) - My branch of the quasar research group's code for analyzing quasar spectroscopic data 
+- [Quasar Research Pipeline](https://github.com/paolaUWB/DR16Q/tree/Maddi) - My branch of the UW quasar research group's code for analyzing quasar spectroscopic data 
 - [Synapse](https://github.com/madalyg/Synapse) — AI task prioritization with Google Calendar/Tasks
 - [rocket_operation_sim](https://github.com/madalyg/rocket_operation_sim) — rocket flight dynamics / GNC simulation (C++). Implements RK4 integration and automated testing
 
